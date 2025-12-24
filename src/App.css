@@ -1,0 +1,21 @@
+/* App.css - SIMPLE VERSION */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #0e1217, #1a2230);
+  color: #e6edf3;
+  min-height: 100vh;
+}
+
+/* Let's keep your page components using .page class for now */
+.page {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
